@@ -1,19 +1,11 @@
-# Requisitos de Utilizador
+# LAN Party - Sistema de Gestão de Inscrições e Torneios
 
-## RU01 - Registo de Participantes
-**Descrição**: O sistema deve permitir o registo de participantes no evento.
-**Prioridade**: Alta
+Bem-vindo ao repositório do projeto de software para a LAN Party do NEEI.
 
-## RU02 - Inscrição em Torneios
-**Descrição**: Os participantes devem ser capazes de inscrever-se nos torneios da LAN Party.
-**Prioridade**: Alta
+## Documentação
 
-## RU03 - Gestão de Pagamentos
-**Descrição**: O sistema deve suportar a gestão de pagamentos para participantes externos à Universidade.
-**Prioridade**: Média
+1. [Requisitos de Utilizador](./Requisitos-de-Utilizador)
+2. [Requisitos de Sistema](./Requisitos-de-Sistema)
+3. [Requisitos Não Funcionais](./Requisitos-Nao-Funcionais)
 
-...
-
-## RU0X - Consulta de Resultados em Tempo Real
-**Descrição**: O sistema deve permitir a consulta de resultados dos torneios em tempo real.
-**Prioridade**: Alta
+Explore as diferentes secções da documentação do sistema para obter detalhes sobre cada parte do desenvolvimento.
