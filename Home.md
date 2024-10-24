@@ -5,3 +5,4 @@
 3. [Requisitos Não Funcionais](./Requisitos-Nao-Funcionais)
 4. [Atores do sistema](./Atores)
 5. [Use Cases do sistema](./Use-Cases-do-sistema)
+6. [Descrição do Use Cases](./Descrição-do-Use-Cases)
