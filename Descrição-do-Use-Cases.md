@@ -122,7 +122,7 @@ Comportamento normal:
 Comportamento alternativo:
 * Se não houver encomendas pendentes, o sistema exibe uma mensagem informativa.
 
-10. UC10: Avaliar Produtos
+## Use Case 10: Avaliar Produtos
 
 Ator: Utilizador
 
