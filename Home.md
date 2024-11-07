@@ -11,3 +11,4 @@
 9. [Atributos de Classe](./Atributos-de-Classe)
 10. [Operações de Classe](./Operações-de-Classe)
 11. [Relações/Associações Existentes](./Relações/Associações-Existentes)
+12. [Diagrama de Classes](./Diagrama-de-Classes)
