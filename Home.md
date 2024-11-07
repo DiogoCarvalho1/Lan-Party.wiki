@@ -9,4 +9,4 @@
 7. [Diagrama do Use Case](./Diagrama-do-Use-Case)
 8. [Classes do Sistema](./Classes-do-Sistema)
 9. [Atributos de Classe](./Atributos-de-Classe)
-10. 
+10. [Operações de Classe](./Operações-de-Classe)
