@@ -7,3 +7,4 @@
 5. [Use Cases do sistema](./Use-Cases-do-sistema)
 6. [Descrição do Use Cases](./Descrição-do-Use-Cases)
 7. [Diagrama do Use Case](./Diagrama-do-Use-Case)
+8. [Classes do sistema](./Classes-do-sistema)
