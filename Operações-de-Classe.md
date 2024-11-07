@@ -1,41 +1,41 @@
 ### Utilizador:
-fazerLogin(email, senha): Permite ao utilizador acessar o sistema.
+FazerLogin(email, senha): Permite ao utilizador acessar o sistema.
 
-editarPerfil(dados): Permite ao utilizador alterar informações de perfil.
+EditarPerfil(dados): Permite ao utilizador alterar informações de perfil.
 
-visualizarHistorico(): Retorna o histórico de transações do utilizador.
+VisualizarHistorico(): Retorna o histórico de transações do utilizador.
 
 ### Administrador:
-gerirProdutos(): Permite adicionar, editar ou remover produtos.
+GerirProdutos(): Permite adicionar, editar ou remover produtos.
 
-gerirUtilizadores(): Permite visualizar e alterar informações dos utilizadores.
+GerirUtilizadores(): Permite visualizar e alterar informações dos utilizadores.
 
 ### Produto:
-atualizarEstoque(quantidade): Atualiza a quantidade disponível em estoque.
+AtualizarEstoque(quantidade): Atualiza a quantidade disponível em estoque.
 
-exibirDetalhes(): Retorna informações detalhadas do produto.
+ExibirDetalhes(): Retorna informações detalhadas do produto.
 
 ### Carrinho:
-adicionarProduto(produto): Adiciona um produto ao carrinho.
+AdicionarProduto(produto): Adiciona um produto ao carrinho.
 
-removerProduto(produto): Remove um produto do carrinho.
+RemoverProduto(produto): Remove um produto do carrinho.
 
-calcularTotal(): Calcula o valor total dos produtos no carrinho.
+CalcularTotal(): Calcula o valor total dos produtos no carrinho.
 
 ### Encomenda:
-atualizarStatus(novoStatus): Atualiza o status da encomenda.
+AtualizarStatus(novoStatus): Atualiza o status da encomenda.
 
-exibirDetalhes(): Retorna informações detalhadas da encomenda.
+ExibirDetalhes(): Retorna informações detalhadas da encomenda.
 
 ### Pagamento:
-processarPagamento(): Realiza o processamento do pagamento.
+ProcessarPagamento(): Realiza o processamento do pagamento.
 
-atualizarStatus(novoStatus): Atualiza o status do pagamento.
+AtualizarStatus(novoStatus): Atualiza o status do pagamento.
 
 ### Envio:
-atualizarStatus(novoStatus): Atualiza o status de envio.
+AtualizarStatus(novoStatus): Atualiza o status de envio.
 
-estimativaEntrega(): Retorna a data estimada de entrega.
+EstimativaEntrega(): Retorna a data estimada de entrega.
 
 ### Avaliação:
-exibirAvaliacao(): Exibe as avaliações de um produto.
+ExibirAvaliacao(): Exibe as avaliações de um produto.
